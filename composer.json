@@ -1,0 +1,6 @@
+{
+    "name": "cancho/spotify-caso09",
+    "description": "Actividad 08 - Invitaciones de un plan familiar",
+    "require": {"php": ">=8.1", "ext-pdo": "*", "ext-pdo_mysql": "*"},
+    "autoload": {"classmap": ["src/"]}
+}

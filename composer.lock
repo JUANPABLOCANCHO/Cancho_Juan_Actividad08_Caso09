@@ -1,0 +1,20 @@
+{
+    "_readme": [
+        "Lock file for project without external dependencies."
+    ],
+    "content-hash": "2832e7ac0e98c7b91dd5ab6d2609c532",
+    "packages": [],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}
